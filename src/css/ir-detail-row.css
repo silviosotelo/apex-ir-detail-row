@@ -1,0 +1,67 @@
+/* Botones de control en toolbar IR */
+.a-IRR-buttonGroup.js-ir-detail-controls {
+    display: inline-flex;
+    gap: 0.25rem;
+    margin-right: 0.5rem;
+}
+
+.a-IRR-button.js-ir-detail-expand-all,
+.a-IRR-button.js-ir-detail-collapse-all {
+    white-space: nowrap;
+}
+
+/* Iconos personalizados */
+.icon-irr-expand-all:before {
+    content: "\f0fe"; /* fa-plus-square */
+    font-family: "FontAwesome";
+}
+
+.icon-irr-collapse-all:before {
+    content: "\f146"; /* fa-minus-square */
+    font-family: "FontAwesome";
+}
+
+/* Responsive: ocultar labels en pantallas pequeñas */
+@media (max-width: 640px) {
+    .js-ir-detail-controls .a-IRR-button-label {
+        display: none;
+    }
+}
+
+/* Filas de detalle */
+tr.ir-detail-row td.ir-detail-cell {
+    background-color: #f8f9fa;
+    padding: 1rem;
+    border-top: 2px solid #dee2e6;
+    border-bottom: 2px solid #dee2e6;
+}
+
+tr.ir-detail-row .t-Region {
+    box-shadow: inset 0 2px 6px rgba(0,0,0,0.08);
+    border-radius: 4px;
+}
+
+tr.ir-detail-row .a-IRR-table {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+tr.ir-detail-row .a-IRR-table thead th {
+    background-color: #e9ecef;
+    padding: 0.5rem;
+    font-weight: 600;
+}
+
+tr.ir-detail-row .a-IRR-table tbody td {
+    padding: 0.5rem;
+}
+
+/* Animación loading */
+.t-Icon.fa-refresh.fa-anim-spin {
+    animation: fa-spin 1s infinite linear;
+}
+
+@keyframes fa-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
